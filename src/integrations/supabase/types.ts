@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -24,6 +24,7 @@ export type Database = {
           user_id: string
           xp_awarded: number | null
         }
+        ComputedFields: never
         Insert: {
           badge: string
           description?: string | null
@@ -52,6 +53,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -77,6 +79,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           chat_id: string
           content: string
@@ -118,6 +121,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           all_day?: boolean | null
           color?: string | null
@@ -165,6 +169,7 @@ export type Database = {
           subject_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -203,6 +208,7 @@ export type Database = {
           review_count: number | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           back: string
           created_at?: string
@@ -248,6 +254,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed?: boolean | null
           created_at?: string
@@ -287,6 +294,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           attachments?: Json | null
           content?: string | null
@@ -331,6 +339,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -362,6 +371,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed?: boolean | null
           duration_minutes: number
@@ -412,6 +422,7 @@ export type Database = {
           wake_time: string | null
           year: number | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           college?: string | null
@@ -457,18 +468,19 @@ export type Database = {
           created_at: string
           difficulty: Database["public"]["Enums"]["difficulty"] | null
           id: string
-          questions: Json
+          questions: NonNullable<Json>
           score: number | null
           subject_id: string | null
           title: string
           total: number | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           difficulty?: Database["public"]["Enums"]["difficulty"] | null
           id?: string
-          questions: Json
+          questions: NonNullable<Json>
           score?: number | null
           subject_id?: string | null
           title: string
@@ -479,7 +491,7 @@ export type Database = {
           created_at?: string
           difficulty?: Database["public"]["Enums"]["difficulty"] | null
           id?: string
-          questions?: Json
+          questions?: NonNullable<Json>
           score?: number | null
           subject_id?: string | null
           title?: string
@@ -502,17 +514,18 @@ export type Database = {
           ends_on: string | null
           id: string
           period: Database["public"]["Enums"]["plan_period"]
-          plan: Json
+          plan: NonNullable<Json>
           starts_on: string | null
           title: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           ends_on?: string | null
           id?: string
           period: Database["public"]["Enums"]["plan_period"]
-          plan: Json
+          plan: NonNullable<Json>
           starts_on?: string | null
           title?: string | null
           user_id: string
@@ -522,7 +535,7 @@ export type Database = {
           ends_on?: string | null
           id?: string
           period?: Database["public"]["Enums"]["plan_period"]
-          plan?: Json
+          plan?: NonNullable<Json>
           starts_on?: string | null
           title?: string | null
           user_id?: string
@@ -540,6 +553,7 @@ export type Database = {
           name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           code?: string | null
           color?: string | null
@@ -580,6 +594,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           completed_at?: string | null
@@ -642,6 +657,7 @@ export type Database = {
           user_id: string
           xp: number
         }
+        ComputedFields: never
         Insert: {
           last_active_date?: string | null
           level?: number
